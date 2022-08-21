@@ -3,7 +3,10 @@ Pages are added with the `#addPages(Sendable...)` method.
 ## Sendables
 A `Sendable` is an abstraction layer for Discord messages. This abstraction doesn't come with limitations, you can add to them everything a Discord message can contain.
 
-We create the default implementation of `Sendable`, which is a `SendableImpl`. In this example, we create 3 pages whilst taking full advantage of what Discord messages offer.
+We create the default implementation of `Sendable`, which is a `SendableImpl`. 
+
+## Create and add pages
+In this example, we create 3 pages whilst taking full advantage of what Discord messages offer.
 
 ```java
 public class Example extends Book {
@@ -37,6 +40,7 @@ public class Example extends Book {
 }
 ```
 
+## For temporary books
 Remember, the process is the same for temporary books, you are creating a `Book` object.
 
 ```java
@@ -44,3 +48,5 @@ Book book = new Book()
     .addPages(new SendableImpl("Easy")
     .build();
 ```
+
+Since the process for temporary books is exactly the same, I will not specify again.
