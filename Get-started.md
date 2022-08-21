@@ -1,12 +1,12 @@
-I encourage you to read the [introduction](https://github.com/lutzseverino/discord-books/wiki/Introduction) before getting started.
+Before getting started, I encourage you to read the [introduction](https://github.com/lutzseverino/discord-books/wiki/Introduction).
 
 ## Instantiating the library
-Some settings are available to us while instantiating, we can choose to tweak them or leave everything by default.
+Some settings are available to us while instantiating; we can choose to tweak them or leave everything by default.
 
 ### Databases
-Though the library might seem simple, we still need to store the books somewhere, and that means a database is required.
+Though the library might seem simple, we still need to store the books somewhere, meaning a database is required.
 
-By default, everything is stored in a hash map, both temporary and permanent. This is fine for permanent books, – as long as you don't have thousands of them – but not so much for temporary ones. At some point, you will need to reboot your program to avoid memory to fill up.
+By default, everything is stored in a hash map, both temporary and permanent. This is fine for permanent books – as long as you don't have thousands of them – but not so much for temporary ones. At some point, you will need to reboot your program to avoid memory filling up.
 
 You change databases by calling the `#setDatabase()` and `#setTemporaryDatabase()` methods.
 
@@ -16,7 +16,7 @@ DiscordBooks discordBooks = new DiscordBooks()
         .setTemporaryDatabase(new GuavaDB());
 ```
 
-If you don't want to think for your own database implementation, you can use one of the extra provided ones.
+If you don't want to create your database implementation, you can use one of the extra provided ones.
 
 #### Extra default implementations
 * guava (GuavaDB)
@@ -33,7 +33,7 @@ You may add them to your project:
 Remember to change `DB` and `VERSION` accordingly.
 
 #### Create your own
-It's possible that the extra provided ones aren't enough, luckily, creating your own is very easy. Simply implement the `BookDB` interface.
+It's possible that the extra provided ones aren't enough; luckily, creating your own is very easy. Simply implement the `BookDB` interface.
 
 For instance, this is the default hash map implementation.
 ```java
