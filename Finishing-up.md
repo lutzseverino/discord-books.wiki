@@ -50,3 +50,4 @@ jdaReceivable.receive(new Book()
     .build()
 );
 ```
+By the way, now's the time to specify the owners of the book, these are the users that are allowed to navigate through the book. We do that by calling the `#setOwners()` method.
